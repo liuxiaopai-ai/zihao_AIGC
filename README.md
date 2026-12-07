@@ -55,7 +55,7 @@ Midjourney：https://www.midjourney.com
 Stable Diffusion：
 https://huggingface.co/spaces/stabilityai/stable-diffusion
 
-https://stablediffusionweb.com/#demo
+https://yeri.ai/
 
 DreamStudio：https://beta.dreamstudio.ai/dream
 
